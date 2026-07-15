@@ -1,0 +1,21 @@
+UPLOAD ALL OF THESE TO THE ROOT OF YOUR GITHUB REPOSITORY:
+
+.github/               IMPORTANT: contains the APK build workflow
+app/
+docs/
+.gitignore
+build.gradle
+gradle.properties
+settings.gradle
+README.md
+UPLOAD-CHECKLIST.txt
+
+The repository must show "app" at the top level. Do not put everything inside an extra ScienceGeek folder.
+
+After upload:
+1. Open GitHub > Actions.
+2. Open "Build Science Geek APK".
+3. Tap "Run workflow" if it did not start automatically.
+4. Wait for a green check.
+5. Open the finished run and download "ScienceGeek-debug-apk" under Artifacts.
+6. Extract the artifact ZIP and install app-debug.apk.
