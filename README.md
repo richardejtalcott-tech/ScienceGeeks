@@ -1,30 +1,18 @@
-# Science Geek Android App
+# Science Geek v1.0.3 — Android 15 foundation
 
-A complete Android Studio project for the first working Science Geek prototype.
+A GitHub-buildable Android prototype targeted at Android 15 and tested structurally for the Samsung Galaxy S21 Ultra use case.
 
-## Included features
+## Included
 
-- Atom application icon
-- Animated oxygen-atom loading screen
-- Galaxy background
-- Matte-gold periodic table with engraved-style lettering
-- All 118 elements are tappable
-- Pinch zoom, drag, two-finger twist, and double-tap reset
-- Animated and zoomable atomic detail page for every element
-- Atomic number, mass, estimated neutron count, category, period, group, electrons, and shell layout
-- No advertisements and no internet permission
-- GitHub Actions workflow that builds an installable debug APK
+- Animated oxygen atom introduction
+- Galaxy-themed custom-drawn periodic table
+- All 118 element tiles and detail screens
+- Pinch zoom, drag, rotation gestures, and double-tap reset
+- Android 15-safe activity startup without legacy immersive-mode calls
+- GitHub Actions workflow that builds and verifies `app-debug.apk`
 
-## Build through GitHub
+## Build
 
-Upload every file and folder in this directory to the root of an empty GitHub repository. The hidden `.github` folder is required.
+Push the extracted project contents to the root of a GitHub repository. Open **Actions → Build Science Geek APK**. Download the `ScienceGeek-v1.0.3-debug-apk` artifact after a successful run, extract it, and install `app-debug.apk`.
 
-Then open **Actions > Build Science Geek APK**. When the run finishes successfully, download the `ScienceGeek-debug-apk` artifact, extract it, and install `app-debug.apk`.
-
-## Android Studio
-
-The project uses Java, Android Gradle Plugin 8.7.3, Gradle 8.9, Java 17, compile SDK 35, target SDK 35, and minimum SDK 26. Android Studio can import the folder directly. GitHub Actions installs Gradle automatically, so a Gradle wrapper is not required for the cloud build.
-
-## Current rendering approach
-
-This version uses custom Android Canvas drawing to provide responsive pseudo-3D depth, lighting, zoom, movement, and rotation without a large game-engine dependency. A later version can migrate the visuals to OpenGL ES, Filament, or another full 3D engine.
+This is the stable prototype foundation. The graphics use custom Android Canvas pseudo-3D rendering; true GPU 3D can be added in later versions after launch stability is confirmed.

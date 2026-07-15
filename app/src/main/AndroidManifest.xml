@@ -7,8 +7,17 @@
         android:roundIcon="@drawable/ic_atom"
         android:supportsRtl="true"
         android:theme="@style/Theme.ScienceGeek">
-        <activity android:name=".ElementDetailActivity" android:screenOrientation="sensorLandscape" />
-        <activity android:name=".MainActivity" android:screenOrientation="sensorLandscape" />
+
+        <activity
+            android:name=".ElementDetailActivity"
+            android:exported="false"
+            android:screenOrientation="sensorLandscape" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:screenOrientation="sensorLandscape" />
+
         <activity
             android:name=".SplashActivity"
             android:exported="true"
